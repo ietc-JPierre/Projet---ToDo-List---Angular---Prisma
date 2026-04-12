@@ -1,0 +1,14 @@
+{
+  "name": "TodoListElectron",
+  "version": "1.0.0",
+  "description": "Todo list en Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^29.0.0"
+  }
+}

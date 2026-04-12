@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #d9cbcb;
+  padding: 20px;
+}
+
+.todo-container {
+  max-width: 400px;
+  margin: auto;
+}
+
+#taskInput {
+  width: 70%;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+#addBtn {
+  padding: 10px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#taskList li {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.delete {
+  cursor: pointer;
+  color: rgb(18, 11, 11);
+  font-weight: bold;
+}
+.checkbox {
+  margin-right: auto;
+}

@@ -2,7 +2,7 @@ const taskInput = document.getElementById('taskInput');
 const addButton = document.getElementById('addButton');
 const taskList = document.getElementById('taskList');
 
-// ➕ ajouter
+//  ajouter
 async function addTask() {
     const text = taskInput.value.trim();
     if (text === '') return;
@@ -13,7 +13,7 @@ async function addTask() {
     renderTasks();
 }
 
-// 🔄 afficher toutes les tâches
+//  afficher toutes les tâches
 async function renderTasks() {
     const tasks = await window.api.getTodos();
 
@@ -52,7 +52,7 @@ async function renderTasks() {
 
         li.appendChild(left);
         li.appendChild(del);
-        
+
         taskList.appendChild(li);
     });
 }

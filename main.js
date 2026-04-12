@@ -35,7 +35,7 @@ ipcMain.handle('delete-todo', (event, index) => {
 //  démarrage
 app.whenReady().then(createWindow);
 
-//  (optionnel mais pro)
+
 app.on('window-all-closed', () => {
   if (process.platform !== 'darwin') app.quit();
 });

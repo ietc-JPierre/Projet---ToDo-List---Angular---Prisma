@@ -3,10 +3,10 @@
 
   <input 
     [(ngModel)]="newTaskTitle" 
-    placeholder="Nouvelle tâche..." 
+    placeholder="New Task..." 
     (keyup.enter)="addTask()">
   
-  <button (click)="addTask()">Ajouter</button>
+  <button (click)="addTask()">Add Task</button>
 
   <ul>
     @for (task of todoListService.tasks(); track task.id) {

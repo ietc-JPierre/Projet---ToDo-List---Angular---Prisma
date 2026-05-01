@@ -7,7 +7,7 @@ import { TodoListComponent } from './components/todo-list/todo-list-component';
   imports: [TodoListComponent], // On importe directement le composant TodoList
   template: `
     <div style="padding: 20px;">
-      <h1>Mon Application Todo</h1>
+      <h1>My Application Todo</h1>
       <app-todo-list></app-todo-list>
     </div>
   `

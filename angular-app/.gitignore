@@ -5,7 +5,7 @@
 /tmp
 /out-tsc
 /bazel-out
-
+out/
 # Node
 /node_modules
 npm-debug.log
@@ -13,6 +13,8 @@ yarn-error.log
 
 # IDEs and editors
 .idea/
+.vite/
+.pnpm-debug.log
 .project
 .classpath
 .c9/
@@ -38,6 +40,11 @@ yarn-error.log
 testem.log
 /typings
 __screenshots__/
+
+# Prisma
+.env
+/prisma/migrations/
+/prisma/db_name.db
 
 # System files
 .DS_Store

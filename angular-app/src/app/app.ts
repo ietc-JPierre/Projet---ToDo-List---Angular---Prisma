@@ -1,10 +1,10 @@
-import { Component } from '@angular/core';
+import { Component, forwardRef } from '@angular/core';
 import { TodoListComponent } from './components/todo-list/todo-list-component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [TodoListComponent], // On importe directement le composant TodoList
+  imports: [forwardRef(() => TodoListComponent)], // On importe directement le composant TodoList
   template: `
     <div style="padding: 20px;">
       <h1>My Application Todo</h1>

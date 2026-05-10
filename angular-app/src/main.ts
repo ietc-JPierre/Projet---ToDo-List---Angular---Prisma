@@ -1,3 +1,4 @@
+import '@angular/compiler';
 import { bootstrapApplication } from '@angular/platform-browser';
 import { appConfig } from './app/app.config'; // Contient tes providers (routing, etc.)
 import { AppComponent } from './app/app'; // Ton composant principal

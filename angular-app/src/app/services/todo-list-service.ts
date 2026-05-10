@@ -13,6 +13,7 @@ declare global {
       getTodos: () => Promise<Task[]>;
       addTodo: (title: string) => Promise<Task>;
       deleteTodo: (id: number) => Promise<void>;
+      toggleTodo: (id: number) => Promise<void>;
     };
   }
 }
@@ -40,6 +41,16 @@ export class TodoListService {
     if (window.api) {
       await window.api.deleteTodo(id);
       await this.loadTasks(); // Recharge la liste après suppression
+    }
+  }
+
+  async toggleTaskCompletion(id: number) {
+    if (window.api) {
+      const task = this.tasks().find(t => t.id === id);
+      if (task) {
+        await window.api.toggleTodo(id);
+        await this.loadTasks(); // Recharge la liste après modification
+      }
     }
   }
 }

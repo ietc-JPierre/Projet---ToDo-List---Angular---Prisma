@@ -1,0 +1,18 @@
+<div class="todo-container">
+  <h2>Ma Liste de Tâches</h2>
+
+  <input 
+    [(ngModel)]="newTaskTitle" 
+    placeholder="New Task..." 
+    (keyup.enter)="addTask()">
+  
+  <button (click)="addTask()">Add Task</button>
+
+  <ul>
+    @for (task of todoListService.tasks(); track task.id) {
+      <li>{{ task.title }}</li>
+    } @empty {
+      <li>Aucune tâche pour le moment !</li>
+    }
+  </ul>
+</div>
